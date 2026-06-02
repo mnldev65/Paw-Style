@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+.navBar {
+    margin-left: 30px;
+    margin-top: 15px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    padding: 20px 30px; 
+    gap: 20px;
+}
+
+.navBar-image {
+    width: 40px;
+    height: 40px;
+}
+
+.navBar p {
+    font-size: 18px;
+    text-decoration: none;
+    padding: 10px 10px 0 10px;
+    color: #333333;
+    font-weight: 900;
+}
+
+.link {
+    font-size: 18px;
+    text-decoration: none;
+    padding: 10px 10px 0 10px;
+    color: #333333;
+    font-weight: 500;
+    cursor: url('../image-svg/paw.png') 25 25, auto;
+}
+ 
+.link:hover {
+    color: #FFB347;
+}
+
+.btn-navBar {
+    margin-top: 10px;
+    padding: 7px 20px 7px 20px;
+    background-color: #FFB347;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    color: #F8F9FA;
+    font-size: 18px; 
+    cursor: url('../image-svg/paw.png') 25 25, auto;
+}
+
+main {
+    overflow: hidden;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.image-jpg {
+    width: 100%;
+    height: 230px;
+}
+
+.card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-content>.card-title {
+    margin: 0 0 10px 0;
+    color: #222;
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+.card-content>.card-description {
+    color: #222222;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.card-content>.card-price {
+    display: block;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 15px 0;
+    color: #0c7538;
+}
+
+.card-content>.card-button {
+    background-color: #FFB347;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s;
+    display: block;
+    width: 100%;
+    font-weight: 900;
+    font-size: 15px;
+    color: #222;
+}
+
+.footer {
+    background-color: #222222; 
+    color: #F8F9FA;
+    padding: 60px 0 20px 0;
+    margin-top: 80px; 
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.footer-logo img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-logo span {
+    font-size: 22px;
+    font-weight: 900;
+    color: #FFB347; 
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #CCCCCC;
+}
+
+
+.footer-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #F8F9FA;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #CCCCCC;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #FFB347;
+    padding-left: 5px; 
+}
+
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-link {
+    text-decoration: none;
+    color: #CCCCCC;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.social-link:hover {
+    color: #FFB347;
+}
+
+
+.footer-bottom {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #444444;
+    text-align: center;
+    font-size: 13px;
+    color: #888888;
+}

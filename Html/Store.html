@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/story.css">
+    <title>story.com</title>
+    
+</head>
+
+<body>
+    <header>
+        <nav class="navBar">
+            <img class="navBar-image" src="../image-svg/pegada.png" alt="animal paw">
+            <p>PawStyle</p>
+            <a class="link" href="index.html">
+                Home
+            </a>
+
+            <a class="link" href="Services.html">
+                Services
+            </a>
+            
+            <a class="link" href="Store.html">
+                Store
+            </a>
+            
+            <a class="link" href="ContactUs.html">
+                Contact Us
+            </a>
+            
+            <a class="link" href="Login.html">
+                Login
+            </a>
+
+            <button class="btn-navBar">Sign Up</button> 
+
+            <div class="search-container">
+                <input 
+                    type="text"
+                    id="searchInput" 
+                    class="search-input"
+                    placeholder="search..."
+                />
+                <button 
+                    id="searchBtn" 
+                    class="search-btn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="hero">
+            <h1>Elevate Your Pet's Lifestyle</h1>
+            <p>Discover our curated collection of premium toys, treats, and accessories.</p>
+            <button>Shop Collection</button>
+    </section>
+
+    <main>
+        <div class="container">
+            <h2 class="section-title">Today’s Special Offers</h2>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- insire js -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column brand-info">
+                <div class="footer-logo">
+                    <img src="../image-svg/pegada.png" alt="PawStyle Logo">
+                    <span>PawStyle</span>
+                </div>
+                <p class="footer-description">
+                    Elevating pet lifestyle with premium care and exclusive products. Your best friend deserves the best style.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li><a href="Store.html">Store</a></li>
+                    <li><a href="ContactUs.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-title">Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">TikTok</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 PawStyle. All rights reserved. Built with ❤️ for pets.</p>
+        </div>
+    </footer>
+
+    <script src="../javaScript/store.js"></script>
+</body>
+</html>

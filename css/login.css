@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+.navBar {
+    margin-left: 30px;
+    margin-top: 15px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    padding: 20px 30px; 
+    gap: 20px;
+}
+
+.navBar-image {
+    width: 40px;
+    height: 40px;
+}
+
+.navBar p {
+    font-size: 18px;
+    text-decoration: none;
+    padding: 10px 10px 0 10px;
+    color: #333333;
+    font-weight: 900;
+}
+
+.link {
+    font-size: 18px;
+    text-decoration: none;
+    padding: 10px 10px 0 10px;
+    color: #333333;
+    font-weight: 500;
+    cursor: url('../image-svg/paw.png') 25 25, auto;
+}
+
+.link:hover {
+    color: #FFB347;
+}
+
+.btn-navBar {
+    margin-top: 10px;
+    padding: 7px 20px 7px 20px;
+    background-color: #FFB347;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    color: #F8F9FA;
+    font-size: 18px; 
+    cursor: url('../image-svg/paw.png') 25 25, auto;
+}
+
+.login-pg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-login {
+    border: solid 2.5px;
+    border-radius: 8px;
+    border-color: #bebebe;
+    padding: 30px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 10px 40px #00000056;
+}
+
+.card-login h1 {
+    color: #FFB347;
+    font-size: 40px;
+    padding-bottom: 20px;
+    font-weight: 700;
+}
+
+.forms-login {
+    width: 100%; 
+    display: flex;
+    flex-direction: column;
+}
+
+.textfield {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    width: 100%;             
+    margin-bottom: 15px;  
+}
+
+.textfield label {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-size: 18px;
+    font-weight: 600;
+    gap: 5px;
+}
+
+.textfield input {
+    width: 100%;
+    padding: 10px;  
+    border: 1.5px solid #bebebe;
+    border-radius: 5px;
+    outline: none;    
+    font-size: 16px;
+}
+
+.textfield input:focus {
+    border-color: #FFB347; 
+}
+
+.btn-login {
+    background-color: #FFB347;
+    color: whitesmoke;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 6px;
+    padding: 12px; 
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: none;
+    box-shadow: 0 10px 40px #00000056;
+}
+
+.card-login a {
+    color: #ff9602;
+    align-items: center;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+video {
+    margin-left: 310px;
+    border: none;
+}
+
+.footer {
+    background-color: #222222; 
+    color: #F8F9FA;
+    padding: 60px 0 20px 0;
+    margin-top: 100px; 
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.footer-logo img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer-logo span {
+    font-size: 22px;
+    font-weight: 900;
+    color: #FFB347; 
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #CCCCCC;
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #F8F9FA;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #CCCCCC;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #FFB347;
+    padding-left: 5px; 
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-link {
+    text-decoration: none;
+    color: #CCCCCC;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.social-link:hover {
+    color: #FFB347;
+}
+
+.footer-bottom {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #444444;
+    text-align: center;
+    font-size: 13px;
+    color: #888888;
+}
