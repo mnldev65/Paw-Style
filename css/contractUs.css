@@ -254,3 +254,91 @@
     font-size: 13px;
     color: #888888;
 }
+
+@media (max-width: 768px) {
+    .navBar {
+        margin-left: 0;
+        margin-top: 0;
+        margin-bottom: 0;
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 12px;
+        background-color: #ffffff;
+        border-bottom: 1px solid #eaeaea;
+    }
+
+    .navBar p {
+        padding: 0;
+        margin-bottom: 5px;
+    }
+
+    .link {
+        font-size: 16px;
+        padding: 6px;
+        display: inline-block;
+    }
+
+    .btn-navBar {
+        width: 100%;
+        max-width: 280px;
+        margin-top: 5px;
+        padding: 10px 20px;
+    }
+
+    .container {
+        flex-direction: column; 
+        height: auto;          
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+    .ContactInformation, 
+    .contact-form {
+        height: auto;         
+        padding: 25px 20px;
+    }
+
+    .ContactInformation p {
+        margin-bottom: 10px;   
+        font-size: 15px;
+    }
+
+    .ContactInformation video {
+        height: auto;        
+        max-height: 220px;
+        margin-top: 20px;
+    }
+
+    .form-title {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .card-button {
+        margin-top: 20px;     
+        width: 100%;
+    }
+
+    .footer {
+        margin-top: 40px;
+        padding: 40px 0 20px 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .footer-logo {
+        justify-content: center;
+    }
+
+    .social-icons {
+        align-items: center;
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+}

@@ -67,7 +67,6 @@ main {
 .service-card {
     background: #fff;
     border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
     overflow: hidden;
     transition: transform 0.3s ease;
     display: flex;
@@ -228,4 +227,70 @@ main {
     text-align: center;
     font-size: 13px;
     color: #888888;
+}
+
+@media (max-width: 768px) {
+    .navBar {
+        margin-left: 0;
+        margin-top: 0;
+        margin-bottom: 20px; 
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 12px;
+        background-color: #ffffff;
+        border-bottom: 1px solid #eaeaea;
+    }
+
+    .navBar p {
+        padding: 0;
+        margin-bottom: 5px;
+    }
+
+    .link {
+        font-size: 16px;
+        padding: 6px;
+        display: inline-block;
+    }
+
+    .btn-navBar {
+        width: 100%;
+        max-width: 280px;
+        margin-top: 5px;
+        padding: 10px 20px;
+    }
+
+    .services-grid {
+        padding: 20px 15px; 
+        gap: 20px;
+    }
+
+    .service-card {
+        max-width: 100%;
+    }
+
+    .image-jpg {
+        height: 200px; 
+        object-fit: cover; 
+    }
+
+    .card-content {
+        padding: 20px 15px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .footer-logo {
+        justify-content: center;
+    }
+
+    .social-icons {
+        align-items: center;
+        flex-direction: row; 
+        justify-content: center;
+        gap: 20px;
+    }
 }
